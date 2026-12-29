@@ -10,7 +10,7 @@ export default function Home() {
         </h1>
         <p className={styles.line}>Design &amp; development studio. Coming soon.</p>
       </div>
-      <a className={styles.link} href="https://www.instagram.com/2am_studio/">
+      <a className={styles.link} href="https://www.instagram.com/twoam_studio/">
         Instagram
       </a>
     </main>
