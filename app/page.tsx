@@ -4,7 +4,6 @@ import { InstagramIcon } from "@/components/instagram-icon";
 import { Logo } from "@/components/logo";
 import { MailIcon } from "@/components/mail-icon";
 import { PixelField } from "@/components/pixel-field";
-import { SawaDocLogo } from "@/components/sawadoc-logo";
 import styles from "./page.module.css";
 
 const EMAIL = "team.twoamstudio@gmail.com";
@@ -47,21 +46,6 @@ export default function Home() {
         </div>
 
         <Clients />
-
-        <section className={styles.work}>
-          <h2 className={styles.title}>2AM did it best</h2>
-          <a className={styles.project} href="https://sawadoc.com">
-            <h3 className={styles.name}>
-              <SawaDocLogo />
-            </h3>
-            <span className={styles.about}>
-              Online doctor, treatments and home lab tests in Kenya
-            </span>
-            <span className={styles.visit}>
-              Visit site <span className={styles.arrow}>↗</span>
-            </span>
-          </a>
-        </section>
       </main>
     </div>
   );
