@@ -3,9 +3,6 @@
   --headline: clamp(2.5rem, 5.4vw, 5.5rem);
   position: relative;
   isolation: isolate;
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
   font-size: 1rem;
   line-height: 1.4;
 }
@@ -71,8 +68,9 @@
   flex: none;
 }
 
-.main {
-  flex: 1;
+/* The first screen leaves room for the next heading to show. */
+.first {
+  min-height: calc(100svh - 72px - 76px);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -129,7 +127,7 @@
     max-width: 10ch;
   }
 
-  .main {
+  .first {
     gap: 64px;
   }
 }

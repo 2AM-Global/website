@@ -1,3 +1,4 @@
+import { Clients } from "@/components/clients";
 import { Drawer, Drawers } from "@/components/drawers";
 import { InstagramIcon } from "@/components/instagram-icon";
 import { Logo } from "@/components/logo";
@@ -40,22 +41,26 @@ export default function Home() {
         </Drawers>
       </header>
 
-      <main className={styles.main}>
-        <h1 className={styles.headline}>
-          Design &amp; development studio
-        </h1>
+      <main>
+        <div className={styles.first}>
+          <h1 className={styles.headline}>
+            Design &amp; development studio
+          </h1>
 
-        <a className={styles.project} href="https://sawadoc.com" data-field="project">
-          <h2 className={styles.name}>
-            <SawaDocLogo />
-          </h2>
-          <span className={styles.about}>
-            Online doctor, treatments and home lab tests in Kenya
-          </span>
-          <span className={styles.visit}>
-            Visit site <span className={styles.arrow}>↗</span>
-          </span>
-        </a>
+          <a className={styles.project} href="https://sawadoc.com" data-field="project">
+            <h2 className={styles.name}>
+              <SawaDocLogo />
+            </h2>
+            <span className={styles.about}>
+              Online doctor, treatments and home lab tests in Kenya
+            </span>
+            <span className={styles.visit}>
+              Visit site <span className={styles.arrow}>↗</span>
+            </span>
+          </a>
+        </div>
+
+        <Clients />
       </main>
     </div>
   );

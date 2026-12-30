@@ -1,0 +1,124 @@
+.section {
+  padding: 20px var(--edge) clamp(40px, 5vw, 72px);
+}
+
+.title {
+  font-size: clamp(1.5rem, 2.6vw, 2.5rem);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+}
+
+.map {
+  position: relative;
+  container-type: inline-size;
+  margin-block: clamp(32px, 4vw, 56px);
+}
+
+.map canvas {
+  display: block;
+  width: 100%;
+  aspect-ratio: 180 / 67;
+}
+
+/* Names sit beside the lights drawn on the map, at the same squares. */
+.pin {
+  position: absolute;
+  padding: 3px 8px;
+  font-size: 1rem;
+  line-height: 1.3;
+  background: #fff;
+}
+
+/* Sarajevo's name waits over the Atlantic, so it does not hide any country. */
+.pin[data-city="Sarajevo"] {
+  --reach: 9.4cqw;
+  left: 55.28%;
+  top: 26.12%;
+  transform: translate(calc(-100% - var(--reach)), -50%);
+}
+
+.pin[data-city="Sarajevo"]::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 100%;
+  width: calc(var(--reach) - 12px);
+  height: 2px;
+  background: #ffb300;
+}
+
+.pin[data-city="Nairobi"] {
+  left: 60.28%;
+  top: 58.96%;
+  transform: translate(22px, -50%);
+}
+
+.clocks {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px clamp(32px, 6vw, 96px);
+  list-style: none;
+}
+
+.clocks svg {
+  display: block;
+  width: 100%;
+  max-width: 340px;
+}
+
+.place {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+  font-size: clamp(1.25rem, 1.8vw, 1.75rem);
+  line-height: 1.3;
+}
+
+.place i {
+  flex: none;
+  width: 12px;
+  height: 12px;
+}
+
+.client {
+  background: #ffb300;
+}
+
+.two {
+  background: #000;
+}
+
+.detail {
+  color: #5c5c5c;
+}
+
+@media (max-width: 639px) {
+  .map {
+    margin-inline: calc(var(--edge) * -1);
+  }
+
+  .map canvas {
+    aspect-ratio: 64 / 67;
+  }
+
+  .pin[data-city="Sarajevo"] {
+    --reach: 19cqw;
+    left: 41.41%;
+    top: 26.12%;
+  }
+
+  .pin[data-city="Nairobi"] {
+    left: 55.47%;
+    top: 58.96%;
+  }
+
+  .clocks {
+    grid-template-columns: 1fr;
+  }
+
+  .clocks svg {
+    max-width: 260px;
+  }
+}
