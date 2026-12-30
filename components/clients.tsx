@@ -222,7 +222,7 @@ export function Clients() {
   ];
 
   return (
-    <section className={styles.section} aria-labelledby="clients">
+    <section className={styles.section} aria-labelledby="clients" data-field-end>
       <h2 id="clients" className={styles.title}>
         Our clients, day and night
       </h2>

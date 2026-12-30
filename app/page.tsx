@@ -43,14 +43,17 @@ export default function Home() {
 
       <main>
         <div className={styles.first}>
-          <h1 className={styles.headline}>
-            Design &amp; development studio
-          </h1>
+          <h1 className={styles.headline}>Design &amp; development studio</h1>
+        </div>
 
-          <a className={styles.project} href="https://sawadoc.com" data-field="project">
-            <h2 className={styles.name}>
+        <Clients />
+
+        <section className={styles.work}>
+          <h2 className={styles.title}>2AM did it best</h2>
+          <a className={styles.project} href="https://sawadoc.com">
+            <h3 className={styles.name}>
               <SawaDocLogo />
-            </h2>
+            </h3>
             <span className={styles.about}>
               Online doctor, treatments and home lab tests in Kenya
             </span>
@@ -58,9 +61,7 @@ export default function Home() {
               Visit site <span className={styles.arrow}>↗</span>
             </span>
           </a>
-        </div>
-
-        <Clients />
+        </section>
       </main>
     </div>
   );

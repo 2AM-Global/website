@@ -68,14 +68,10 @@
   flex: none;
 }
 
-/* The first screen leaves room for the next heading to show. */
+/* Open space for the moving background, short enough that the map shows below. */
 .first {
-  min-height: calc(100svh - 72px - 76px);
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 200px;
-  padding: 24px var(--edge) var(--edge);
+  min-height: calc(62svh - 72px);
+  padding: 24px var(--edge) 0;
 }
 
 .headline {
@@ -86,7 +82,19 @@
   letter-spacing: -0.035em;
 }
 
+.work {
+  padding: clamp(40px, 5vw, 72px) var(--edge) var(--edge);
+}
+
+.title {
+  font-size: clamp(1.5rem, 2.6vw, 2.5rem);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+}
+
 .project {
+  margin-top: clamp(32px, 4vw, 56px);
   display: grid;
   grid-template-columns: 1fr auto;
   align-items: end;
@@ -125,10 +133,6 @@
 @media (min-width: 900px) {
   .headline {
     max-width: 10ch;
-  }
-
-  .first {
-    gap: 64px;
   }
 }
 

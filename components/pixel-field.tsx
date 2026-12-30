@@ -8,7 +8,7 @@ const TRAIL = ["#dadada", "#c8c8c8", "#b4b4b4", "#a0a0a0"];
 
 /**
  * The moving background: drifting pixels, with a trail that follows the pointer.
- * It ends above the project, so the logo there sits on plain white.
+ * It ends where the section marked data-field-end begins.
  */
 export function PixelField() {
   const ref = useRef<HTMLCanvasElement>(null);
@@ -32,7 +32,7 @@ export function PixelField() {
       ctx.clearRect(0, 0, canvas.width, canvas.height);
 
       for (let y = 0; y < rows; y++) {
-        // Thin out towards the project, so its logo sits on plain white.
+        // Thin out towards the end instead of stopping in a hard line.
         const fade = Math.min(1, (rows - y) / 7);
         for (let x = 0; x < cols; x++) {
           const i = y * cols + x;
@@ -59,11 +59,11 @@ export function PixelField() {
 
     function measure() {
       const box = page.getBoundingClientRect();
-      const project = page.querySelector("[data-field='project']")!.getBoundingClientRect();
+      const end = page.querySelector("[data-field-end]")!.getBoundingClientRect();
 
       cell = box.width >= 900 ? Math.max(10, Math.round(box.width / 120)) : 8;
       const scale = Math.min(2, window.devicePixelRatio || 1);
-      const height = Math.max(0, project.top - box.top - 24);
+      const height = Math.max(0, end.top - box.top);
       canvas.width = box.width * scale;
       canvas.height = height * scale;
       canvas.style.height = `${height}px`;
