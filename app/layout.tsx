@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { GeistSans } from "geist/font/sans";
 import "./globals.css";
 
-const description = "Design & development studio. Coming soon.";
+const description = "Design & development studio";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://2am.global"),
