@@ -1,6 +1,7 @@
 import { Drawer, Drawers } from "@/components/drawers";
 import { InstagramIcon } from "@/components/instagram-icon";
 import { Logo } from "@/components/logo";
+import { MailIcon } from "@/components/mail-icon";
 import { PixelField } from "@/components/pixel-field";
 import { SawaDocLogo } from "@/components/sawadoc-logo";
 import styles from "./page.module.css";
@@ -31,6 +32,7 @@ export default function Home() {
                 <span>{INSTAGRAM}</span>
               </a>
               <a href={`mailto:${EMAIL}`}>
+                <MailIcon className={styles.icon} />
                 <span>{EMAIL}</span>
               </a>
             </div>
