@@ -4,6 +4,8 @@ import { InstagramIcon } from "@/components/instagram-icon";
 import { Logo } from "@/components/logo";
 import { MailIcon } from "@/components/mail-icon";
 import { PixelField } from "@/components/pixel-field";
+import { Repair } from "@/components/repair";
+import { Services } from "@/components/services";
 import styles from "./page.module.css";
 
 const EMAIL = "team.twoamstudio@gmail.com";
@@ -46,6 +48,8 @@ export default function Home() {
         </div>
 
         <Clients />
+        <Services />
+        <Repair email={EMAIL} />
       </main>
     </div>
   );
