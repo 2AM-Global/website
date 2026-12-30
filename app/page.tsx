@@ -39,7 +39,7 @@ export default function Home() {
       </header>
 
       <main className={styles.main}>
-        <h1 className={styles.headline} data-field="headline">
+        <h1 className={styles.headline}>
           Design &amp; development studio
         </h1>
 
