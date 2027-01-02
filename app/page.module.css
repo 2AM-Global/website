@@ -23,13 +23,7 @@
 }
 
 .logo {
-  width: 104px;
-}
-
-.logo svg {
-  display: block;
-  width: 100%;
-  height: auto;
+  width: clamp(124px, 12vw, 168px);
 }
 
 .info {
